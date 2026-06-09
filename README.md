@@ -56,7 +56,7 @@ mv ~/.local/state/nvim{,.bak} 2>/dev/null
 mv ~/.cache/nvim{,.bak} 2>/dev/null
 
 # 2. Clone this repo into place
-git clone https://github.com/pramish/nvim ~/.config/nvim
+git clone https://github.com/pramish/pramish-nvim ~/.config/nvim
 
 # 3. Launch — Lazy installs everything on first start
 nvim
